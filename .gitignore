@@ -1,0 +1,25 @@
+# Credentials & sessions
+config.py
+.session-*
+.browser-state.json
+
+# Output
+output/
+
+# Debug screenshots
+debug_*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.claude/
+.vscode/
+.idea/
